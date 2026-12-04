@@ -1,0 +1,50 @@
+# Antigravity - Quantumult X remote filter
+# Updated: 2026-12-04
+# Default policy: proxy. Override with force-policy in [filter_remote].
+# Official endpoint references:
+# https://antigravity.google/docs/enterprise
+# https://docs.cloud.google.com/docs/security/compliance/deploy-antigravity-us-public-sector
+# Additional community-observed endpoints:
+# https://gist.github.com/solohsu/faaa9a81143947236bc04f95c15894f9
+# Domain routing only; DNS and tunnel configuration are separate.
+
+# Application and feature flags
+host-suffix, antigravity.google, proxy
+host-suffix, antigravity.google.com, proxy
+host-suffix, antigravity-unleash.goog, proxy
+host, antigravity-cli-auto-updater-974169037036.us-central1.run.app, proxy
+host, antigravity-hub-auto-updater-974169037036.us-central1.run.app, proxy
+host, jetski-webchannel.googleapis.com, proxy
+
+# Cloud Code and model APIs
+host, cloudcode-pa.googleapis.com, proxy
+host, daily-cloudcode-pa.googleapis.com, proxy
+host, autopush-cloudcode-pa.sandbox.googleapis.com, proxy
+host, aicode.googleapis.com, proxy
+host, cloudaicompanion.googleapis.com, proxy
+host, businessaicode.googleapis.com, proxy
+host-wildcard, *-businessaicode.googleapis.com, proxy
+host, businessaicode.us.rep.googleapis.com, proxy
+host, businessaicode.eu.rep.googleapis.com, proxy
+host, businessaicode.mtls.googleapis.com, proxy
+host, aiplatform.googleapis.com, proxy
+host, aiplatform.us.rep.googleapis.com, proxy
+host, aiplatform.eu.rep.googleapis.com, proxy
+host, aiplatform.mtls.googleapis.com, proxy
+host, discoveryengine.googleapis.com, proxy
+host, us-discoveryengine.googleapis.com, proxy
+host, eu-discoveryengine.googleapis.com, proxy
+host, discoveryengine.mtls.googleapis.com, proxy
+host, us-discoveryengine.mtls.googleapis.com, proxy
+host, eu-discoveryengine.mtls.googleapis.com, proxy
+
+# Google OAuth and shared client services
+# These hosts may also be used by other Google apps.
+host, accounts.google.com, proxy
+host, oauth2.googleapis.com, proxy
+host, www.googleapis.com, proxy
+host, lh3.googleusercontent.com, proxy
+host, feedback-pa.googleapis.com, proxy
+host, firebaselogging-pa.googleapis.com, proxy
+host, play.googleapis.com, proxy
+host, chromewebstore.google.com, proxy
